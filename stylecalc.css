@@ -1,0 +1,132 @@
+body { 
+    margin: 0; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh; 
+    background: linear-gradient(135deg, #000000, #ffffff); /* Gradiente suave de rosa */
+    font-family: Arial, Helvetica, sans-serif; 
+}
+
+
+#calculator { 
+    background-color: rgb(86, 86, 86); 
+    border-radius: 15px; 
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2); 
+    width: 360px; /* Ajuste do tamanho da calculadora */
+    overflow: hidden;  
+}
+
+#display { 
+    width: 100%; 
+    padding: 20px; 
+    font-size: 3rem; 
+    text-align: left; /* Alinhamento de texto à direita para simular o display de uma calculadora */
+    border: none; 
+    background-color: rgba(0, 0, 0, 0.664); 
+    color: #dfdfdf; 
+    border-radius: 10px 10px 0 0; /* Borda arredondada apenas na parte superior */
+    box-shadow: inset 0px 2px 5px rgba(0, 0, 0, 0.1); /* Efeito de sombra para dar profundidade */
+}
+
+#keys { 
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 15px; /* Aumenta o espaço entre os botões */
+    padding: 20px;
+}
+
+button { 
+    width: 70px;  /* Ajuste de largura dos botões */
+    height: 70px; /* Ajuste de altura dos botões */
+    border-radius: 50%; 
+    border: none; 
+    background-color: rgb(42, 42, 42); 
+    color: white; 
+    font-size: 2.5rem; 
+    font-weight: bold; 
+    cursor: pointer; 
+    transition: background-color 0.2s ease, transform 0.1s ease; 
+}
+
+button:hover { 
+    background-color: rgb(0, 0, 0); 
+    transform: scale(1.1); 
+}
+
+.operator-btn { 
+    background-color: rgb(0, 0, 0); 
+}
+
+.operator-btn:hover { 
+    background-color: rgba(0, 0, 0, 0.589); 
+    transform: scale(1.1); 
+}
+
+button:active { 
+    transform: scale(1); 
+}
+
+#clear { 
+    background-color: rgba(78, 78, 78, 0.7); 
+}
+
+#clear:hover { 
+    background-color: rgba(0, 0, 0, 0.9); 
+}
+
+#equal { 
+    background-color: #535353; 
+}
+
+#equal:hover { 
+    background-color: #5d5c5c; 
+}
+
+/* Ajustes extras para o botão igual e estilo do botão clear */
+button#clear {
+    background-color: rgba(61, 61, 61, 0.7); /* Definido para o botão Clear */
+}
+
+button#clear:hover {
+    background-color: rgba(82, 82, 82, 0.9);
+}
+
+button#equal {
+    background-color: #060405;
+}
+
+button#equal:hover {
+    background-color: #272727;
+}
+
+/* Adicionando um pouco mais de padding para os botões do número */
+button {
+    padding: 0; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Garantindo que a calculadora tenha um layout que se ajuste bem ao tamanho da tela */
+@media (max-width: 400px) {
+    #calculator {
+        width: 100%;
+        padding: 15px;
+    }
+
+    button {
+        font-size: 2rem;
+        width: 60px;
+        height: 60px;
+    }
+
+    #display {
+        font-size: 2rem;
+    }
+
+    #keys {
+        padding: 15px;
+        gap: 10px;
+    }
+}
